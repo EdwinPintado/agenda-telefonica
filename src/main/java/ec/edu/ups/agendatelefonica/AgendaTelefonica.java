@@ -98,13 +98,13 @@ public class AgendaTelefonica {
                 }
               
             } else if (opcion == 3) {
-                System.out.println("Opción por implementar");
+                System.out.println("\nOpción por implementar\n");
 
             } else if (opcion == 4) {
-                System.out.println("Usted ha salido del programa");
+                System.out.println("\nUsted ha salido del programa\n");
 
             } else {
-                System.out.println("Opción no valida.");
+                System.out.println("\nOpción no valida\n");
             }
 
         } while (opcion != 4);
